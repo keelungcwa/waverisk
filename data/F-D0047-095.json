@@ -1,9 +1,9 @@
 {
  "cwaopendata": {
   "@xmlns": "urn:cwa:gov:tw:cwacommon:0.1",
-  "Identifier": "610e2f3c-4942-4994-b302-f1c278e5069c",
+  "Identifier": "ff45825c-f0cc-470d-9cff-b86ed70c4431",
   "Sender": "weather@cwa.gov.tw",
-  "Sent": "2026-12-01T16:54:15+08:00",
+  "Sent": "2026-12-01T18:14:07+08:00",
   "Status": "Actual",
   "Scope": "Public",
   "MsgType": "Issue",
@@ -80,7 +80,7 @@
      "StartTime": "2026-12-01T18:00:00+08:00",
      "EndTime": "2026-12-04T18:00:00+08:00"
     },
-    "Update": "2026-12-01T16:54:15+08:00"
+    "Update": "2026-12-01T18:14:07+08:00"
    },
    "Locations": {
     "LocationsName": [
