@@ -1,20 +1,20 @@
 {
  "cwaopendata": {
   "@xmlns": "urn:cwa:gov:tw:cwacommon:0.1",
-  "identifier": "1aa9be96-60ac-45ca-9f73-758894a04e74",
+  "identifier": "45b81322-d3bd-4f1a-8c6c-0ccdd042d5e8",
   "Email": "od@cwa.gov.tw",
-  "sent": "2026-12-01T15:24:44+08:00",
+  "sent": "2026-12-02T21:53:47+08:00",
   "status": "Actual",
   "msgType": "Issue",
   "dataid": "B0083-006",
   "scope": "Public",
   "dataset": {
    "Description": "海岸異常浪發生風險",
-   "DateTime": "2026-12-02T02:00:00+08:00",
+   "DateTime": "2026-12-03T08:00:00+08:00",
    "Location": [
     {
      "LocationName": "新北龍洞",
-     "RiskValue": "1"
+     "RiskValue": "0"
     },
     {
      "LocationName": "基隆碧砂",
