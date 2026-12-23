@@ -14,9 +14,9 @@
     "ocean_current_speed_range": "0.2~0.8",
     "ocean_current_direction": "西北",
     "alert_level": 1,
-    "max_risk": 1,
-    "max_risk_label": "中",
-    "final_risk": 1
+    "max_risk": 2,
+    "max_risk_label": "高",
+    "final_risk": 2
   },
   {
     "location_name": "中山區沿海",
@@ -90,9 +90,9 @@
     "ocean_current_speed_range": "0.1~0.9",
     "ocean_current_direction": "偏西",
     "alert_level": 0,
-    "max_risk": 0,
-    "max_risk_label": "低",
-    "final_risk": 0
+    "max_risk": 2,
+    "max_risk_label": "高",
+    "final_risk": 2
   },
   {
     "location_name": "金山區沿海",
