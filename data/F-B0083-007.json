@@ -1,16 +1,16 @@
 {
  "cwaopendata": {
   "@xmlns": "urn:cwa:gov:tw:cwacommon:0.1",
-  "identifier": "45f3e89e-ef61-4878-852a-27b6072bacf2",
+  "identifier": "d180b359-3ff0-40f6-aed1-a8d1df58dae8",
   "Email": "od@cwa.gov.tw",
-  "sent": "2026-12-26T03:52:21+08:00",
+  "sent": "2026-12-26T09:17:16+08:00",
   "status": "Actual",
   "msgType": "Issue",
   "dataid": "B0083-007",
   "scope": "Public",
   "dataset": {
    "Description": "海岸異常浪發生風險",
-   "DateTime": "2026-12-26T20:00:00+08:00",
+   "DateTime": "2026-12-27T02:00:00+08:00",
    "Location": [
     {
      "LocationName": "新北龍洞",
