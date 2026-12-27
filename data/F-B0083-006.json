@@ -1,16 +1,16 @@
 {
  "cwaopendata": {
   "@xmlns": "urn:cwa:gov:tw:cwacommon:0.1",
-  "identifier": "a3753e67-54cb-4a2a-9c92-ec266f59e15a",
+  "identifier": "60264759-59cb-44a9-88d0-623753b8e259",
   "Email": "od@cwa.gov.tw",
-  "sent": "2026-12-26T09:17:16+08:00",
+  "sent": "2026-12-27T03:31:46+08:00",
   "status": "Actual",
   "msgType": "Issue",
   "dataid": "B0083-006",
   "scope": "Public",
   "dataset": {
    "Description": "海岸異常浪發生風險",
-   "DateTime": "2026-12-26T20:00:00+08:00",
+   "DateTime": "2026-12-27T14:00:00+08:00",
    "Location": [
     {
      "LocationName": "新北龍洞",
@@ -30,7 +30,7 @@
     },
     {
      "LocationName": "高雄西子灣",
-     "RiskValue": "1"
+     "RiskValue": "0"
     },
     {
      "LocationName": "桃園永安",
@@ -38,7 +38,7 @@
     },
     {
      "LocationName": "台南安平",
-     "RiskValue": "2"
+     "RiskValue": "1"
     },
     {
      "LocationName": "花蓮石梯坪",
@@ -46,7 +46,7 @@
     },
     {
      "LocationName": "台東富岡",
-     "RiskValue": "2"
+     "RiskValue": "1"
     },
     {
      "LocationName": "台中台中港",
@@ -62,7 +62,7 @@
     },
     {
      "LocationName": "屏東興海",
-     "RiskValue": "2"
+     "RiskValue": "1"
     },
     {
      "LocationName": "苗栗外埔港",
